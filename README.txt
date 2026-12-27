@@ -1,0 +1,1 @@
+Portfolio website. Upload all files from this archive (including .nojekyll) to the root of a GitHub Pages repository and enable publishing from that branch. Keep portfolio-content.json separately as your editing backup. Open index.html locally to check the static copy, or use a web server. The exported site has no draft editor.
